@@ -1,0 +1,13 @@
+In my many years of real estate investing, I've come across many peculiar characters. Some encounters were quite humorous, others not so much. But regardless of whom, or what I come across, I always remember one thing, "Keep it professional."
+
+Sometimes the fine line between personal and business gets blurred by enraged testosterone and high blood pressure. As business professionals we need to always remember to keep things strictly business and to not let our emotions get the best of us. Not everyone is going to like you and you're not going like everyone you come across, but keep things professional.
+
+I once had a tenant buyer who I thought was a sweet, old lady until she didn't pay the rent. I then posted a notice at her door and when I started to walk away, she came out the house huffing and puffing. She proceeded to shout at me telling me I had no right to post such things on "her" property and that as an elder I should give her more time to be able to pay. Which by the way, at this point this tenant buyer was already one month behind on payments. How much more time did she think I was going to give her? I then told her that it's only her property if she continues to pay the monthly payments, and that being an elder does not exempt her from making her payments. She loudly responded, "You aren't getting one red penny from me!" That pretty much did it for me. My anger shot through the roof of my skull and I just couldn't help but to shout back and threaten to get the authorities on her as well as an eviction. By this time, all her shouting had attracted a neighbor and I'm pretty sure he witnessed my shouting at some "poor old innocent lady". I let her get the best of me and it showed.
+
+Again, always keep it professional. Here are a few tips on how to do so if ever you catch yourself in a spit flying, back talking, sailor cursing, blood boiling, teeth grinding moment with one of your clients.
+
+1) Never raise your voice. Once the volume goes up, av; [شركات نقل الاثاث](https://www.furnituretransportcompany.com/) so will everything else.
+2) Don't forget to breathe. The lack of oxygen circulating through your body will heighten your anger.
+3) Keep silent. If you can, just don't say anything at all. Let them look like a fool ranting and raving while you stand back and appear to be the victim of some crazy client.
+4) Walk away from the situation. Know that if they're too busy shouting, then whatever you have to say won't be heard so leaving would be the most productive thing.
+5) Always have someone with you. It's always good to have witnesses, especially those that are on your side and can vouch for your innocence.
