@@ -1,1 +1,23 @@
-Welcome to the moving wiki!
+Você tem um grupo idealizador que está ajudando você a realizar os objetivos de hoje e fazer um progresso sério em direção aos sonhos de amanhã? A rede imobiliária número 1 da América está fazendo exatamente isso para pessoas nos Estados Unidos. E se você? Você está vivendo a vida que sonhou? Caso contrário, rodeie-se de pessoas que também estão se esforçando para se tornar algo maior do que hoje - junte-se ou inicie um grupo idealizador.
+
+Se você está lendo isso agora, SAIR DO SEU TRABALHO! Haha Só brincando. Mas, sério, se você está trabalhando para outra pessoa ... você tem uma estratégia de saída da força de trabalho? [شركة نقل الاثاث](https://www.furnituretransportcompany.com/) Se você faz, ótimo! Se não, por que não? Se não, vá imediatamente e descubra o que você quer ter na vida ... marine por alguns dias. Pedaço. Seja específico. Medite ou ore.
+
+Uma coisa fenomenal sobre o investimento em imóveis é que isso pode ser feito de várias maneiras; para ter sucesso, você só precisa decidir o que deseja realizar (ou seja, quem "o sucesso com imóveis" permitirá que VOCÊ SEJA) e depois planejar um plano para chegar lá. Uma maneira útil de começar é começar a fazer perguntas como: "O que preciso fazer para ter todas essas coisas / qualidades / circunstâncias / sonhos / realizações que quero na minha vida? Você se lembra, agora, é SUA vida!
+
+Responda a essas perguntas e você terá uma lista de ATIVIDADES. Mas por onde você começa agora que tem uma lista de atividades? Boa pergunta e, infelizmente, uma que não pode ser respondida tão rapidamente e geralmente como descobrir o que você quer ter e, em seguida, o que você deve fazer para obter o que deseja. Você já deve saber o que quer ter em sua vida. Essas coisas são concretas, tangíveis na maior parte. Eles lidam com COISAS e EXPERIÊNCIAS:
+
+"Quero ter tanto tempo com minha família quanto qualquer um de nós possa suportar!"
+
+"Quero ter a capacidade de tirar férias em qualquer lugar, a qualquer momento - e sem nenhuma razão!"
+
+"Quero ter liberdade financeira para seguir minhas paixões"
+
+"Quero ter dinheiro suficiente para dar o dízimo de US $ 100.000 à minha igreja"
+
+Essas perguntas são fáceis e, se você ainda não as mapeou ... vá em frente! Para aqueles que já estão a bordo, responda à pergunta mais difícil .... "Quem você tem que SER para fazer sem esforço as coisas necessárias para ter tudo o que você sempre quis na vida?" Isso não é algo que eu ou qualquer outra pessoa possa lhe dizer. Acredite, eu ainda estou descobrindo isso sozinho e trabalhando com meu grupo de idealizadores para implementar o que encontro. Tenho certeza de que esta é uma jornada ao longo da vida em que embarcamos quando tomamos a decisão de decidir quem queremos ser. Então ... quem é você afinal? Verdade? Você sabe? Talvez :) Espero que sim ...
+
+Mas é mais fácil descobrir se você fala sobre isso com alguém que se importa e ajudará a guiá-lo através do processo de pensamento de auto-atualização e foco. Napoleon Hill disse: "Vamos imitar aqueles com quem nos associamos mais de perto". Vamos nos associar estreitamente com pessoas de integridade, pessoas de visão, pessoas que pensam como empreendedores e fazem as coisas acontecerem. Você pode encontrar muitas pessoas assim quando ingressar no grupo idealizador.
+
+Se você deseja planejar e obter acesso a perguntas e respostas a um grupo altamente bem-sucedido de investidores imobiliários que foram responsáveis ​​por centenas de transações imobiliárias, totalizando mais de US $ 500.000.000,00, um benefício exclusivo para os membros selecionados da sua rede imobiliária , Danny Welsh convida você para conferir nosso próximo webinar sobre investimento em imóveis comerciais, um presente para você em nossa rede de mentores quando você se registrar agora: http://www.hisrealestatenetwork.com/753
+
+Empresário, investidor imobiliário, consultor de marketing e redator, leitor dedicado de romances policiais, amante de ótimos churrascos do sul, aficionado do Texas Hold'em Poker e autor publicado, Danny Welsh é apaixonado por duas coisas: capacitar investidores e empreendedores imobiliários a passe para o próximo nível e ajude outros proprietários de empresas a obter melhores resultados com seu marketing, usando principalmente iniciativas de marketing sem custo e baixo custo. Co-fundador da rede social Greatest Real Giveaway e Real Deal Community para investidores imobiliários, Danny é sócio-gerente da HIS Real Estate Network, um grupo de compra de imóveis comerciais.
